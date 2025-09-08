@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Countries quiz</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title>Countries — Purple Minimal</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <button id="btn-bw" class="btn3d sm">Black &amp; White</button>
+  </header>
+
+  <!-- HOME -->
+  <main id="screen-home" class="screen active">
+    <section class="card hero">
+      <div class="brand">
+        <div class="avatar"><span aria-hidden="true">🌍</span></div>
+        <div class="brand-text">
+          <h2 class="brand-name">Alma English</h2>
+          <p class="brand-sub">Safe Space for Teachers</p>
+        </div>
+      </div>
+
+      <div class="home-links">
+        <a class="pill-link" href="https://www.teacherspayteachers.com/store/alma-english" target="_blank" rel="noopener">More Materials</a>
+        <a class="pill-link" href="https://t.me/teachingwithmaria" target="_blank" rel="noopener">Telegram Channel</a>
+      </div>
+
+      <h1 class="title purple">Countries — Game Pack</h1>
+      <p class="level-tag">Levels: <b>Beginner</b> &amp; <b>Intermediate</b></p>
+
+      <div class="center">
+        <button id="btn-start" class="btn3d xl">Start ▶</button>
+      </div>
+
+      <div class="inside">
+        <h3 class="inside-title">What’s inside this app</h3>
+        <ul class="inside-list">
+          <li><b>Flashcards</b> — Flip flag ↔ name; open question prompts</li>
+          <li><b>Spelling Bee</b> — Tiles Build; With Speaker / No Speaker</li>
+          <li><b>Match: Flag ↔ Country</b> — Pairing game</li>
+          <li><b>Match: Country ↔ Nationality</b> — Pairing game</li>
+          <li><b>Quiz</b> — Flag, nationality, food, landmark</li>
+          <li><b>Learn the Words</b> — Info cards (flag, country, nationality, dish, landmark)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- PICK GAME -->
+  <section id="screen-games" class="screen">
+    <div class="card narrow">
+      <h2 class="section-title">Pick Activity</h2>
+      <div class="grid3">
+        <button class="btn3d huge game-btn" data-game="flashcards">🃏 Flashcards</button>
+        <button class="btn3d huge game-btn" data-game="spelling">🔤 Spelling Bee</button>
+        <button class="btn3d huge game-btn" data-game="matchFC">🧩 Match: Flag ↔ Country</button>
+        <button class="btn3d huge game-btn" data-game="matchDN">🧩 Match: Country ↔ Nationality</button>
+        <button class="btn3d huge game-btn" data-game="quiz">📝 Quiz</button>
+        <button class="btn3d huge game-btn" data-game="learn">📚 Learn the Words</button>
+      </div>
+      <div class="center">
+        <button class="btn-back" data-back="#screen-home">← Back</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICK LEVEL (generic) -->
+  <section id="screen-levels" class="screen">
+    <div class="card narrow">
+      <h2 class="section-title">Choose Level</h2>
+      <div class="grid2">
+        <button class="btn3d jumbo level-btn" data-level="beg">Beginner</button>
+        <button class="btn3d jumbo level-btn" data-level="int">Intermediate</button>
+      </div>
+      <div class="center">
+        <button class="btn-back" data-back="#screen-games">← Back</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICK SPEAKER (only for Spelling Bee) -->
+  <section id="screen-speaker" class="screen">
+    <div class="card narrow">
+      <h2 class="section-title">Spelling Bee — Audio</h2>
+      <div class="grid2">
+        <button class="btn3d jumbo speaker-btn" data-speaker="on">🔊 With Speaker</button>
+        <button class="btn3d jumbo speaker-btn" data-speaker="off">🙊 No Speaker</button>
+      </div>
+      <div class="center">
+        <button class="btn-back" data-back="#screen-levels">← Back</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME AREA (reused) -->
+  <section id="screen-game" class="screen">
+    <div class="hud">
+      <button class="btn-back big" id="btn-exit">← Back</button>
+      <div class="pill">Activity: <span id="hud-activity">—</span></div>
+      <div class="pill">Level: <span id="hud-level">—</span></div>
+      <div class="pill" id="hud-extra" hidden>Mode: <span id="hud-mode">—</span></div>
+      <button id="hud-index" class="pill focus" title="Pick item">#<span id="hud-idx">1</span>/<span id="hud-total">—</span></button>
+      <div id="picker" class="picker hidden" role="dialog" aria-label="Pick item"></div>
+    </div>
+
+    <div id="game-wrap" class="game-wrap"><!-- dynamic --></div>
+  </section>
+
+  <footer class="foot">
+    <small>© Alma English — Countries Pack</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
